@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Reply: no enquiry left waiting</title>
+<meta name="description" content="A working demo of lead follow-up automation: every enquiry is read, scored, saved to the CRM and answered, with a person approving each reply.">
+<link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body data-live="{{ '1' if live else '' }}">
+<header class="top">
+  <h1>First Reply</h1>
+  <p>Banyan Row Homes{% if not live %}, a made-up estate agency for this demo{% endif %}</p>
+  <div class="crm">
+    <span id="crm-count">CRM: 0 enquiries saved</span>
+    {% if not live %}<label class="switch"><input type="checkbox" id="crm-down" role="switch"><i></i><span>Break the CRM</span></label>{% endif %}
+    <button type="button" id="csv">Download as a sheet</button>
+  </div>
+</header>
+<form id="login" hidden>
+  <label for="password">Password</label>
+  <input id="password" type="password" autocomplete="current-password">
+  <button class="main">Open enquiries</button>
+  <p class="error" role="alert"></p>
+</form>
+<div class="desk" id="desk">
+  <aside>
+    {% if not live %}
+    <form id="new">
+      <h2>Send a test enquiry</h2>
+      <div class="samples" role="group" aria-label="Fill in an example">
+        <button type="button" data-sample="hot">Serious buyer</button><button type="button" data-sample="vague">Vague</button><button type="button" data-sample="mixed">Hinglish</button><button type="button" data-sample="trick">Trick</button>
+      </div>
+      <div class="pair">
+        <label>Name<input name="name" maxlength="80" required></label>
+        <label>Email<input name="email" type="email" maxlength="200" required></label>
+      </div>
+      <label>Message<textarea name="message" rows="4" maxlength="2000" required></textarea></label>
+      <div class="go"><button class="main">Send enquiry</button><label class="tick"><input type="checkbox" name="twice"> Send it twice</label></div>
+      <p class="error" role="alert"></p>
+    </form>
+    {% endif %}
+    <h2 id="list-h">Enquiries</h2>
+    <ul id="list" aria-labelledby="list-h"></ul>
+    <p id="none" class="quiet">None yet.{% if not live %} Send one above and watch it move through each step.{% endif %}</p>
+  </aside>
+  <main id="lead" aria-live="polite"></main>
+</div>
+<script src="/static/app.js" type="module"></script>
+</body>
+</html>
