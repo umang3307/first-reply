@@ -25,11 +25,15 @@ function make(tag, className, ...children) {
   return node;
 }
 
+// A request that gets no answer ends after 45 seconds, so nothing waits for ever.
+const giveUp = () => AbortSignal.timeout?.(45000);
+
 async function api(path, method = "GET", body) {
   const response = await fetch(path, {
     method,
     headers: { "Content-Type": "application/json", "X-Session": live ? encodeURIComponent(token) : token },
     body: body && JSON.stringify(body),
+    signal: giveUp(),
   });
   const data = await response.json().catch(() => ({}));
   if (!response.ok)
