@@ -1,8 +1,0 @@
-[
-  {"id": "BR-101", "name": "Neem Court", "area": "Sector 62", "bhk": 2, "price": 7800000, "note": "fourth floor, one covered parking space"},
-  {"id": "BR-102", "name": "Cedar Heights", "area": "Sector 62", "bhk": 3, "price": 11500000, "note": "park-facing balcony, ready to move in"},
-  {"id": "BR-103", "name": "Lotus Lane", "area": "Sector 76", "bhk": 2, "price": 6900000, "note": "a short walk from the metro"},
-  {"id": "BR-104", "name": "Palm Row", "area": "Sector 76", "bhk": 3, "price": 9800000, "note": "corner flat with two balconies"},
-  {"id": "BR-105", "name": "River Birch", "area": "Sector 137", "bhk": 2, "price": 7200000, "note": "newly painted, vacant now"},
-  {"id": "BR-106", "name": "The Terraces", "area": "Sector 150", "bhk": 4, "price": 24000000, "note": "private terrace and a study"}
-]
