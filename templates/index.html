@@ -3,50 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>First Reply: no enquiry left waiting</title>
-<meta name="description" content="A working demo of lead follow-up automation: every enquiry is read, scored, saved to the CRM and answered, with a person approving each reply.">
+<title>Enquiries</title>
+<meta name="description" content="Demo of lead follow-up for an estate agent. Enquiries are read, scored, saved to the CRM and given a draft reply for a person to approve.">
 <link rel="icon" href="/static/icon.svg">
 <link rel="stylesheet" href="/static/style.css">
 </head>
 <body data-live="{{ '1' if live else '' }}">
-<header class="top">
-  <h1>First Reply</h1>
-  <p>Banyan Row Homes{% if not live %}, a made-up estate agency for this demo{% endif %}</p>
-  <div class="crm">
-    <span id="crm-count">CRM: 0 enquiries saved</span>
-    {% if not live %}<label class="switch"><input type="checkbox" id="crm-down" role="switch"><i></i><span>Break the CRM</span></label>{% endif %}
-    <button type="button" id="csv">Download as a sheet</button>
-  </div>
+<header>
+  <h1><span id="company"></span> enquiries</h1>
+  <label class="sr" for="find">Search</label><input id="find" type="search" placeholder="Search name or message">
+  <p id="crm" role="status"></p>
+  <button type="button" id="csv" class="link">Download as a sheet</button>
 </header>
+{% if not live %}<div class="demo"><p>Demo with sample people, for</p><label class="sr" for="market">Which agency to show</label><select id="market"></select><button type="button" id="try">Send a test enquiry</button><button type="button" id="skip">Skip two days ahead</button><button type="button" id="power" aria-pressed="false">Turn the CRM off</button></div>{% endif %}
 <form id="login" hidden>
   <label for="password">Password</label>
-  <input id="password" type="password" autocomplete="current-password">
-  <button class="main">Open enquiries</button>
+  <input id="password" type="password" autocomplete="current-password" required>
+  <button class="main">Sign in</button>
   <p class="error" role="alert"></p>
 </form>
-<div class="desk" id="desk">
-  <aside>
-    {% if not live %}
-    <form id="new">
-      <h2>Send a test enquiry</h2>
-      <div class="samples" role="group" aria-label="Fill in an example">
-        <button type="button" data-sample="hot">Serious buyer</button><button type="button" data-sample="vague">Vague</button><button type="button" data-sample="mixed">Hinglish</button><button type="button" data-sample="trick">Trick</button>
-      </div>
-      <div class="pair">
-        <label>Name<input name="name" maxlength="80" required></label>
-        <label>Email<input name="email" type="email" maxlength="200" required></label>
-      </div>
-      <label>Message<textarea name="message" rows="4" maxlength="2000" required></textarea></label>
-      <div class="go"><button class="main">Send enquiry</button><label class="tick"><input type="checkbox" name="twice"> Send it twice</label></div>
-      <p class="error" role="alert"></p>
-    </form>
-    {% endif %}
-    <h2 id="list-h">Enquiries</h2>
-    <ul id="list" aria-labelledby="list-h"></ul>
-    <p id="none" class="quiet">None yet.{% if not live %} Send one above and watch it move through each step.{% endif %}</p>
-  </aside>
-  <main id="lead" aria-live="polite"></main>
-</div>
+<main id="desk">
+  <section class="list" aria-label="Enquiries">
+    <div class="tabs" role="group" aria-label="Show"><button type="button" data-show="open" aria-pressed="true">Needs you <b></b></button><button type="button" data-show="done" aria-pressed="false">Done <b></b></button><button type="button" data-show="all" aria-pressed="false">All <b></b></button></div>
+    <div class="scroll"><table>
+      <thead><tr><th scope="col"><button type="button" data-sort="score">Score</button></th><th scope="col">Name</th><th scope="col">Wants</th><th scope="col">Budget</th><th scope="col">Agent</th><th scope="col"><button type="button" data-sort="created">Arrived</button></th><th scope="col">Status</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table><p id="none" hidden></p></div>
+  </section>
+  <article id="lead" aria-label="Enquiry"></article>
+</main>
+{% if not live %}<dialog id="new" aria-labelledby="new-h">
+  <form method="dialog">
+    <h2 id="new-h">Send a test enquiry</h2>
+    <p>Write your own, or start from one of these.</p>
+    <div class="samples"></div>
+    <label>Name<input name="name" maxlength="80" required autocomplete="off"></label>
+    <label>Email<input name="email" type="email" maxlength="200" required autocomplete="off"></label>
+    <label>Message<textarea name="message" rows="4" maxlength="2000" required></textarea></label>
+    <label class="tick"><input type="checkbox" name="twice"> Send it twice, as a website form sometimes does</label>
+    <p class="error" role="alert"></p>
+    <div class="ends"><button type="button" class="link" id="shut">Cancel</button><button class="main" value="send">Send</button></div>
+  </form>
+</dialog>{% endif %}
 <script src="/static/app.js" type="module"></script>
 </body>
 </html>

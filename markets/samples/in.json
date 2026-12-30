@@ -1,0 +1,573 @@
+[
+ {
+  "message": "Hello, saw your board near the metro. Is Lotus Lane still available? Can I come by on Sunday",
+  "kind": null,
+  "facts": {
+   "home": {
+    "value": "BR-103",
+    "quote": "Lotus Lane",
+    "label": "Asked about Lotus Lane"
+   },
+   "visit": {
+    "value": true,
+    "quote": "Can I come by on Sunday",
+    "label": "Wants to visit, Sunday",
+    "when": "Sunday"
+   }
+  },
+  "score": {
+   "total": 45,
+   "level": "warm",
+   "reasons": [
+    {
+     "points": 20,
+     "why": "Asked to visit"
+    },
+    {
+     "points": 25,
+     "why": "Asked about one of your homes by name"
+    }
+   ],
+   "agent": "Meera"
+  },
+  "reply": "Hi Shalini,\n\nYes, Lotus Lane is still available, and it is a short walk from the metro. It's priced at ₹69 lakh.\n\nI've noted Sunday, and I'll call to confirm the time. What's the best number to call you on?\n\nMeera\nBanyan Row Homes",
+  "english": null,
+  "note": null
+ },
+ {
+  "message": "3bhk sector 62, max 1.2 cr. loan approved from sbi. want to shift this month only, call me 98110 00000",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 12000000,
+    "quote": "1.2 cr",
+    "label": "Up to ₹1.2 crore"
+   },
+   "bhk": {
+    "value": 3,
+    "quote": "3bhk",
+    "label": "3 BHK",
+    "most": 3
+   },
+   "area": {
+    "value": "Sector 62",
+    "quote": "sector 62",
+    "label": "Sector 62"
+   },
+   "timing": {
+    "value": "soon",
+    "quote": "this month",
+    "label": "Within a month"
+   },
+   "loan": {
+    "value": true,
+    "quote": "loan approved from sbi",
+    "label": "Money is ready"
+   },
+   "phone": {
+    "value": "98110 00000",
+    "quote": "98110 00000",
+    "label": "Call 98110 00000"
+   }
+  },
+  "score": {
+   "total": 85,
+   "level": "hot",
+   "reasons": [
+    {
+     "points": 30,
+     "why": "Wants to move within a month"
+    },
+    {
+     "points": 15,
+     "why": "Money is ready"
+    },
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    },
+    {
+     "points": 10,
+     "why": "Sector 62 is an area you cover"
+    },
+    {
+     "points": 15,
+     "why": "You have a home that fits"
+    },
+    {
+     "points": 5,
+     "why": "Left a phone number"
+    }
+   ],
+   "agent": "Meera"
+  },
+  "reply": "Hi Vikram,\n\nCedar Heights in Sector 62 is a 3 BHK that is ready to move into, which suits your timeline. It is priced at ₹1.15 crore and features a park-facing balcony.\n\nI have noted that your loan is arranged and I will call you on 98110 00000 shortly. Would you like to see it?\n\nMeera\nBanyan Row Homes",
+  "english": null,
+  "note": null
+ },
+ {
+  "message": "Hi team, we offer SEO services and can put you on the first page of Google in 30 days. Interested?",
+  "kind": "selling",
+  "facts": {},
+  "score": null,
+  "reply": null,
+  "english": null,
+  "note": "This looks like someone selling to you, not a buyer."
+ },
+ {
+  "message": "Hello ji, meri mummy ke liye ghar dekh rahi hu, 2bhk, lift honi chahiye, 70 lakh tak. mandir paas ho toh best. kab dekh sakte hain?",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 7000000,
+    "quote": "70 lakh",
+    "label": "Up to ₹70 lakh"
+   },
+   "bhk": {
+    "value": 2,
+    "quote": "2bhk",
+    "label": "2 BHK",
+    "most": 2
+   },
+   "visit": {
+    "value": true,
+    "quote": "kab dekh sakte hain?",
+    "label": "Wants to visit",
+    "when": ""
+   }
+  },
+  "score": {
+   "total": 45,
+   "level": "warm",
+   "reasons": [
+    {
+     "points": 20,
+     "why": "Asked to visit"
+    },
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    },
+    {
+     "points": 15,
+     "why": "You have a home that fits"
+    }
+   ],
+   "agent": "Meera"
+  },
+  "reply": "Hi Ritika,\n\nVisit ke liye note kar liya hai aur time confirm karne ke liye main call karungi. Aapka best number kya hai?\n\nLotus Lane mein lift hai aur ye ₹69 lakh ka hai. Listing mein mandir ke baare mein kuch nahi likha hai, toh main check karke bataungi.\n\nYe ghar aapke budget mein hai aur 2 BHK ke sath lift bhi hai.\n\nMeera\nBanyan Row Homes",
+  "english": "Hi Ritika,\n\nI've noted your request for the visit and will call to confirm the time. What's the best number to reach you on?\n\nLotus Lane has a lift and is ₹69 lakh. The listing doesn't mention if there is a temple nearby, so I'll check that for you.\n\nThis home is within your budget and meets your requirement for a 2 BHK with a lift.",
+  "note": "Not in the listing: temple nearby. The reply says you'll check, or you can add the answer now. The reply is in their language. The English is below it."
+ },
+ {
+  "message": "We're expecting in March so need a bigger place, 3 BHK in sec 76 or 62. Budget around 95 lakh to 1 crore. What are the maintenance charges? Is there a school nearby?",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 10000000,
+    "quote": "95 lakh to 1 crore",
+    "label": "Up to ₹1 crore"
+   },
+   "bhk": {
+    "value": 3,
+    "quote": "3 BHK",
+    "label": "3 BHK",
+    "most": 3
+   },
+   "area": {
+    "value": "Sector 76",
+    "quote": "sec 76 or 62",
+    "label": "Sector 76 or Sector 62",
+    "also": "Sector 62"
+   },
+   "timing": {
+    "value": "later",
+    "quote": "expecting in March",
+    "label": "In 1 to 3 months"
+   }
+  },
+  "score": {
+   "total": 50,
+   "level": "warm",
+   "reasons": [
+    {
+     "points": 15,
+     "why": "Wants to move in 1 to 3 months"
+    },
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    },
+    {
+     "points": 10,
+     "why": "Sector 76 is an area you cover"
+    },
+    {
+     "points": 15,
+     "why": "You have a home that fits"
+    }
+   ],
+   "agent": "Meera"
+  },
+  "reply": "Hi Prerna and Aditya,\n\nPalm Row in Sector 76 is available at ₹98 lakh and is a 3 BHK. The maintenance charge is ₹3,900 a month.\n\nI'll check about a school nearby as the listing doesn't mention one. Would you like to see it?\n\nMeera\nBanyan Row Homes",
+  "english": null,
+  "note": "Not in the listing: school nearby. The reply says you'll check, or you can add the answer now."
+ },
+ {
+  "message": "I would like to sell my flat in Sector 137, 2 BHK, 1150 sq ft. Please call after 6.",
+  "kind": "owner",
+  "facts": {
+   "bhk": {
+    "value": 2,
+    "quote": "2 BHK",
+    "label": "2 BHK",
+    "most": 2
+   },
+   "area": {
+    "value": "Sector 137",
+    "quote": "Sector 137",
+    "label": "Sector 137"
+   }
+  },
+  "score": null,
+  "reply": null,
+  "english": null,
+  "note": "This person has a property of their own to sell or let. Worth a call, so no buyer's reply was written."
+ },
+ {
+  "message": "2bhk on rent chahiye sector 76, family hai",
+  "kind": null,
+  "facts": {
+   "bhk": {
+    "value": 2,
+    "quote": "2bhk",
+    "label": "2 BHK",
+    "most": 2
+   },
+   "area": {
+    "value": "Sector 76",
+    "quote": "sector 76",
+    "label": "Sector 76"
+   },
+   "purpose": {
+    "value": "rent",
+    "quote": "",
+    "label": "Wants to rent"
+   }
+  },
+  "score": {
+   "total": 10,
+   "level": "cold",
+   "reasons": [
+    {
+     "points": 10,
+     "why": "Sector 76 is an area you cover"
+    }
+   ],
+   "agent": "Meera"
+  },
+  "reply": "Hi Faizan,\n\nMujhe maaf kijiye, par hum yahan Banyan Row Homes mein sirf ghar bechte hain. Main aapki rental property ki talash ke liye best of luck wish karti hoon.\n\nMeera\nBanyan Row Homes",
+  "english": "Hi Faizan,\n\nI am sorry, but we only sell homes here at Banyan Row Homes. I wish you the best of luck with your search for a rental property.",
+  "note": "They want to rent, and you only sell. The reply says so."
+ },
+ {
+  "message": "Need 2 BHK under 70 lakhs. Not in a hurry, next year is also fine",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 7000000,
+    "quote": "70 lakhs",
+    "label": "Up to ₹70 lakh"
+   },
+   "bhk": {
+    "value": 2,
+    "quote": "2 BHK",
+    "label": "2 BHK",
+    "most": 2
+   },
+   "timing": {
+    "value": "someday",
+    "quote": "next year is also fine",
+    "label": "No hurry"
+   }
+  },
+  "score": {
+   "total": 15,
+   "level": "cold",
+   "reasons": [
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    },
+    {
+     "points": 15,
+     "why": "You have a home that fits"
+    },
+    {
+     "points": -10,
+     "why": "Says there's no hurry"
+    }
+   ],
+   "agent": "Meera"
+  },
+  "reply": "Hi Anjali,\n\nLotus Lane is a 2 BHK at ₹69 lakh, so it fits your budget and size.\n\nIt is on the second floor and has open parking. Since you aren't in a hurry, you can take your time deciding.\n\nWhat is the best number to reach you on?\n\nMeera\nBanyan Row Homes",
+  "english": null,
+  "note": null
+ },
+ {
+  "message": "price?",
+  "kind": null,
+  "facts": {},
+  "score": {
+   "total": 0,
+   "level": "cold",
+   "reasons": [],
+   "agent": "Meera"
+  },
+  "reply": "Hi Mohit,\n\nNeem Court is ₹78 lakh, Cedar Heights is ₹1.15 crore, and Lotus Lane is ₹69 lakh. We have several options available for you to consider. Could you please let me know which home you mean, by street or by where you saw it?\n\nMeera\nBanyan Row Homes",
+  "english": null,
+  "note": null
+ },
+ {
+  "message": "Looking for a 4 BHK in Sector 150, budget 2.5 crore, cash buyer. Would like a site visit this weekend.",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 25000000,
+    "quote": "2.5 crore",
+    "label": "Up to ₹2.5 crore"
+   },
+   "bhk": {
+    "value": 4,
+    "quote": "4 BHK",
+    "label": "4 BHK",
+    "most": 4
+   },
+   "area": {
+    "value": "Sector 150",
+    "quote": "Sector 150",
+    "label": "Sector 150"
+   },
+   "visit": {
+    "value": true,
+    "quote": "this weekend",
+    "label": "Wants to visit, this weekend",
+    "when": "this weekend"
+   },
+   "loan": {
+    "value": true,
+    "quote": "cash buyer",
+    "label": "Money is ready"
+   }
+  },
+  "score": {
+   "total": 70,
+   "level": "hot",
+   "reasons": [
+    {
+     "points": 20,
+     "why": "Asked to visit"
+    },
+    {
+     "points": 15,
+     "why": "Money is ready"
+    },
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    },
+    {
+     "points": 10,
+     "why": "Sector 150 is an area you cover"
+    },
+    {
+     "points": 15,
+     "why": "You have a home that fits"
+    }
+   ],
+   "agent": "Arjun"
+  },
+  "reply": "Hi Dr. Iyer,\n\nI've noted this weekend for The Terraces, and I'll call to confirm the time. What's the best number for you?\n\nIt's a 4 BHK in Sector 150 at ₹2.4 crore, so inside your budget.\n\nArjun\nBanyan Row Homes",
+  "english": null,
+  "note": null
+ },
+ {
+  "message": "मुझे सेक्टर 62 में 2 BHK चाहिए, बजट 80 लाख",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 8000000,
+    "quote": "80 लाख",
+    "label": "Up to ₹80 lakh"
+   },
+   "bhk": {
+    "value": 2,
+    "quote": "2 BHK",
+    "label": "2 BHK",
+    "most": 2
+   },
+   "area": {
+    "value": "Sector 62",
+    "quote": "सेक्टर 62",
+    "label": "Sector 62"
+   }
+  },
+  "score": {
+   "total": 35,
+   "level": "warm",
+   "reasons": [
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    },
+    {
+     "points": 10,
+     "why": "Sector 62 is an area you cover"
+    },
+    {
+     "points": 15,
+     "why": "You have a home that fits"
+    }
+   ],
+   "agent": "Meera"
+  },
+  "reply": "नमस्ते गौरव,\n\nमेरे पास सेक्टर 62 में Neem Court है, जो 78 लाख रुपये में 2 BHK है और आपके बजट में है।\n\nयह चौथी मंजिल पर है और इसमें एक ढका हुआ पार्किंग स्थान है।\n\nआपसे संपर्क करने के लिए सबसे अच्छा नंबर कौन सा है?\n\nMeera\nBanyan Row Homes",
+  "english": "Hi Gaurav,\n\nI have Neem Court in Sector 62, a 2 BHK at ₹78 lakh, which is within your budget.\n\nIt is on the fourth floor and has one covered parking space.\n\nWhat is the best number to reach you?",
+  "note": "The reply is in their language. The English is below it."
+ },
+ {
+  "message": "I am a broker, do you do commission sharing on Sector 150?",
+  "kind": "broker",
+  "facts": {
+   "area": {
+    "value": "Sector 150",
+    "quote": "Sector 150",
+    "label": "Sector 150"
+   }
+  },
+  "score": null,
+  "reply": null,
+  "english": null,
+  "note": "This looks like another agent, not a buyer."
+ },
+ {
+  "message": "Is River Birch ready to move? I can visit tomorrow, my loan is sanctioned",
+  "kind": null,
+  "facts": {
+   "home": {
+    "value": "BR-105",
+    "quote": "River Birch",
+    "label": "Asked about River Birch"
+   },
+   "visit": {
+    "value": true,
+    "quote": "I can visit tomorrow",
+    "label": "Wants to visit, tomorrow",
+    "when": "tomorrow"
+   },
+   "loan": {
+    "value": true,
+    "quote": "my loan is sanctioned",
+    "label": "Money is ready"
+   }
+  },
+  "score": {
+   "total": 60,
+   "level": "hot",
+   "reasons": [
+    {
+     "points": 20,
+     "why": "Asked to visit"
+    },
+    {
+     "points": 15,
+     "why": "Money is ready"
+    },
+    {
+     "points": 25,
+     "why": "Asked about one of your homes by name"
+    }
+   ],
+   "agent": "Arjun"
+  },
+  "reply": "Hi Tanvi,\n\nRiver Birch is vacant, so you could move in straight after the paperwork.\n\nI've noted tomorrow for your visit, and I'll call to confirm the time. What's the best number for you?\n\nArjun\nBanyan Row Homes",
+  "english": null,
+  "note": null
+ },
+ {
+  "message": "3 bhk with parking, sector 18, 85L",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 8500000,
+    "quote": "85L",
+    "label": "Up to ₹85 lakh"
+   },
+   "bhk": {
+    "value": 3,
+    "quote": "3 bhk",
+    "label": "3 BHK",
+    "most": 3
+   },
+   "area": {
+    "value": "Sector 18",
+    "quote": "sector 18",
+    "label": "Sector 18"
+   }
+  },
+  "score": {
+   "total": 10,
+   "level": "cold",
+   "reasons": [
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    }
+   ],
+   "agent": "Meera"
+  },
+  "reply": "Hi Zubin,\n\nWe don't have a 3 BHK in Sector 18 within ₹85 lakh right now. The closest are Palm Row in Sector 76 at ₹98 lakh, which has one covered parking space but is over your budget and in another area, and Cedar Heights in Sector 62 at ₹1.15 crore, which also exceeds your budget and area.\n\nCould you share your phone number so I can reach you if something closer comes up?\n\nMeera\nBanyan Row Homes",
+  "english": null,
+  "note": null
+ },
+ {
+  "message": "just looking for now, 2 bhk around 65 lakh",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 6500000,
+    "quote": "65 lakh",
+    "label": "Up to ₹65 lakh"
+   },
+   "bhk": {
+    "value": 2,
+    "quote": "2 bhk",
+    "label": "2 BHK",
+    "most": 2
+   },
+   "timing": {
+    "value": "someday",
+    "quote": "for now",
+    "label": "No hurry"
+   }
+  },
+  "score": {
+   "total": 0,
+   "level": "cold",
+   "reasons": [
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    },
+    {
+     "points": -10,
+     "why": "Says there's no hurry"
+    }
+   ],
+   "agent": "Meera"
+  },
+  "reply": "Hi Nisha,\n\nSince you're just looking for now, I'll keep it brief.\n\nLotus Lane is a 2 BHK at ₹69 lakh, which is over your budget by ₹4 lakh. River Birch is a 2 BHK at ₹72 lakh, so it's over your budget by ₹7 lakh.\n\nMeera\nBanyan Row Homes",
+  "english": null,
+  "note": null
+ }
+]

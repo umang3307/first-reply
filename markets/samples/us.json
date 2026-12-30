@@ -1,0 +1,505 @@
+[
+ {
+  "message": "Saw the sign at 14 Larkspur Way, is it still available? Could I see it Sunday afternoon?",
+  "kind": null,
+  "facts": {
+   "home": {
+    "value": "HS-101",
+    "quote": "14 Larkspur Way",
+    "label": "Asked about 14 Larkspur Way"
+   },
+   "visit": {
+    "value": true,
+    "quote": "Could I see it Sunday afternoon?",
+    "label": "Wants to visit, Sunday afternoon",
+    "when": "Sunday afternoon"
+   }
+  },
+  "score": {
+   "total": 45,
+   "level": "warm",
+   "reasons": [
+    {
+     "points": 20,
+     "why": "Asked to visit"
+    },
+    {
+     "points": 25,
+     "why": "Asked about one of your homes by name"
+    }
+   ],
+   "agent": "Dana"
+  },
+  "reply": "Hi Rachel,\n\n14 Larkspur Way is currently available at $425,000. I've noted that you would like to visit this Sunday afternoon, and I will call you to confirm the time. What is the best number to reach you on?\n\nDana\nHollis Street Realty",
+  "english": null,
+  "note": null
+ },
+ {
+  "message": "4 bed in Maple Heights, budget $600k, pre-approved with my credit union. Need to move this month. Call me at 555-201-0133",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 600000,
+    "quote": "$600k",
+    "label": "Up to $600,000"
+   },
+   "bhk": {
+    "value": 4,
+    "quote": "4 bed",
+    "label": "4 bed",
+    "most": 4
+   },
+   "area": {
+    "value": "Maple Heights",
+    "quote": "Maple Heights",
+    "label": "Maple Heights"
+   },
+   "timing": {
+    "value": "soon",
+    "quote": "this month",
+    "label": "Within a month"
+   },
+   "loan": {
+    "value": true,
+    "quote": "pre-approved with my credit union",
+    "label": "Money is ready"
+   },
+   "phone": {
+    "value": "555-201-0133",
+    "quote": "555-201-0133",
+    "label": "Call 555-201-0133"
+   }
+  },
+  "score": {
+   "total": 85,
+   "level": "hot",
+   "reasons": [
+    {
+     "points": 30,
+     "why": "Wants to move within a month"
+    },
+    {
+     "points": 15,
+     "why": "Money is ready"
+    },
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    },
+    {
+     "points": 10,
+     "why": "Maple Heights is an area you cover"
+    },
+    {
+     "points": 15,
+     "why": "You have a home that fits"
+    },
+    {
+     "points": 5,
+     "why": "Left a phone number"
+    }
+   ],
+   "agent": "Dana"
+  },
+  "reply": "Hi Darnell,\n\nI've noted you need to move this month, and I'll call 555-201-0133 to discuss the timing.\n\n208 Birchwood Court is a 4 bed in Maple Heights at $589,000, so it fits your budget. It can close in 45 days, but you said you need to move this month.\n\nI'll check with the owner about whether an earlier move is possible and let you know.\n\nDana\nHollis Street Realty",
+  "english": null,
+  "note": "Not in the listing: earlier move possibility. The reply says you'll check, or you can add the answer now."
+ },
+ {
+  "message": "Hi team, we offer SEO services and can put you on the first page of Google in 30 days. Interested?",
+  "kind": "selling",
+  "facts": {},
+  "score": null,
+  "reply": null,
+  "english": null,
+  "note": "This looks like someone selling to you, not a buyer."
+ },
+ {
+  "message": "Hola, busco una casa de 3 recámaras en Eastfield u Old Mill, máximo 430 mil. Tenemos dos perros grandes. ¿Tiene patio?",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 430000,
+    "quote": "430 mil",
+    "label": "Up to $430,000"
+   },
+   "bhk": {
+    "value": 3,
+    "quote": "3 recámaras",
+    "label": "3 bed",
+    "most": 3
+   },
+   "area": {
+    "value": "Eastfield",
+    "quote": "Eastfield u Old Mill",
+    "label": "Eastfield or Old Mill",
+    "also": "Old Mill"
+   }
+  },
+  "score": {
+   "total": 35,
+   "level": "warm",
+   "reasons": [
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    },
+    {
+     "points": 10,
+     "why": "Eastfield is an area you cover"
+    },
+    {
+     "points": 15,
+     "why": "You have a home that fits"
+    }
+   ],
+   "agent": "Dana"
+  },
+  "reply": "Hola Jessica,\n\n14 Larkspur Way en Eastfield tiene un patio cercado y no hay HOA, por lo que no existen restricciones para mascotas. Cuesta $425,000. 31 Tannery Lane en Old Mill cuesta $398,000, pero solo tiene un patio pequeño y no tiene jardín. Las reglas de la HOA permiten mascotas.\n\n¿Cuál de estas te gustaría ver?\n\nDana\nHollis Street Realty",
+  "english": "Hi Jessica,\n\n14 Larkspur Way in Eastfield has a fenced yard and no HOA, so there are no pet restrictions. It is $425,000. 31 Tannery Lane in Old Mill is $398,000, but it only has a small patio and no yard. It does allow pets under the HOA rules.\n\nWhich of these would you like to see?",
+  "note": "The reply is in their language. The English is below it."
+ },
+ {
+  "message": "Hoping to find 3 bedrooms in Old Mill or Eastfield, somewhere around $400k to $430k. What are the property taxes like? Are there good coffee shops nearby?",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 430000,
+    "quote": "$400k to $430k",
+    "label": "Up to $430,000"
+   },
+   "bhk": {
+    "value": 3,
+    "quote": "3 bedrooms",
+    "label": "3 bed",
+    "most": 3
+   },
+   "area": {
+    "value": "Old Mill",
+    "quote": "Old Mill or Eastfield",
+    "label": "Old Mill or Eastfield",
+    "also": "Eastfield"
+   }
+  },
+  "score": {
+   "total": 35,
+   "level": "warm",
+   "reasons": [
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    },
+    {
+     "points": 10,
+     "why": "Old Mill is an area you cover"
+    },
+    {
+     "points": 15,
+     "why": "You have a home that fits"
+    }
+   ],
+   "agent": "Marcus"
+  },
+  "reply": "Hi Luis and Ana,\n\n14 Larkspur Way in Eastfield is $425,000 and 31 Tannery Lane in Old Mill is $398,000. Both are 3 bedrooms and within your price range.\n\nRegarding taxes, 14 Larkspur Way had a tax bill of $5,900 last year, and 31 Tannery Lane had a tax bill of $5,100 last year. The listings do not mention nearby coffee shops, so I will check on those for you.\n\nWhich of these would you like to see?\n\nMarcus\nHollis Street Realty",
+  "english": null,
+  "note": "Not in the listing: nearby coffee shops. The reply says you'll check, or you can add the answer now."
+ },
+ {
+  "message": "I'm thinking of selling my home in Eastfield, 3 bed, 1,900 sq ft. Please call after 6.",
+  "kind": "owner",
+  "facts": {
+   "bhk": {
+    "value": 3,
+    "quote": "3 bed",
+    "label": "3 bed"
+   },
+   "area": {
+    "value": "Eastfield",
+    "quote": "Eastfield",
+    "label": "Eastfield"
+   }
+  },
+  "score": null,
+  "reply": null,
+  "english": null,
+  "note": "This person has a property of their own to sell or let. Worth a call, so no buyer's reply was written."
+ },
+ {
+  "message": "2 bedroom for rent in harbor point?",
+  "kind": null,
+  "facts": {
+   "bhk": {
+    "value": 2,
+    "quote": "2 bedroom",
+    "label": "2 bed",
+    "most": 2
+   },
+   "area": {
+    "value": "Harbor Point",
+    "quote": "harbor point",
+    "label": "Harbor Point"
+   },
+   "purpose": {
+    "value": "rent",
+    "quote": "",
+    "label": "Wants to rent"
+   }
+  },
+  "score": {
+   "total": 10,
+   "level": "cold",
+   "reasons": [
+    {
+     "points": 10,
+     "why": "Harbor Point is an area you cover"
+    }
+   ],
+   "agent": "Marcus"
+  },
+  "reply": "Hi Priya,\n\nWe only sell properties at Hollis Street Realty and do not handle rentals. I wish you the best of luck with your search.\n\nMarcus\nHollis Street Realty",
+  "english": null,
+  "note": "They want to rent, and you only sell. The reply says so."
+ },
+ {
+  "message": "Need 2 beds under 350k. No rush, next year is fine",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 350000,
+    "quote": "350k",
+    "label": "Up to $350,000"
+   },
+   "bhk": {
+    "value": 2,
+    "quote": "2 beds",
+    "label": "2 bed",
+    "most": 2
+   },
+   "timing": {
+    "value": "later",
+    "quote": "next year is fine",
+    "label": "In 1 to 3 months"
+   }
+  },
+  "score": {
+   "total": 40,
+   "level": "warm",
+   "reasons": [
+    {
+     "points": 15,
+     "why": "Wants to move in 1 to 3 months"
+    },
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    },
+    {
+     "points": 15,
+     "why": "You have a home that fits"
+    }
+   ],
+   "agent": "Marcus"
+  },
+  "reply": "Hi Sam,\n\n5B Quayside at $349,000 is a two bedroom home that fits your needs. It has a water view, an elevator building, and one deeded parking space. Would you like to see it?\n\nMarcus\nHollis Street Realty",
+  "english": null,
+  "note": null
+ },
+ {
+  "message": "price?",
+  "kind": null,
+  "facts": {},
+  "score": {
+   "total": 0,
+   "level": "cold",
+   "reasons": [],
+   "agent": "Dana"
+  },
+  "reply": "Hi Mo,\n\n14 Larkspur Way is $425,000, 208 Birchwood Court is $589,000, and 5B Quayside is $349,000. Could you let me know which home you mean, by street or by where you saw it?\n\nDana\nHollis Street Realty",
+  "english": null,
+  "note": null
+ },
+ {
+  "message": "Looking for a 5 bed in Maple Heights, budget $850,000, cash buyer. Would like a tour this weekend.",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 850000,
+    "quote": "$850,000",
+    "label": "Up to $850,000"
+   },
+   "bhk": {
+    "value": 5,
+    "quote": "5 bed",
+    "label": "5 bed",
+    "most": 5
+   },
+   "area": {
+    "value": "Maple Heights",
+    "quote": "Maple Heights",
+    "label": "Maple Heights"
+   },
+   "visit": {
+    "value": true,
+    "quote": "Would like a tour this weekend.",
+    "label": "Wants to visit, this weekend",
+    "when": "this weekend"
+   },
+   "loan": {
+    "value": true,
+    "quote": "cash buyer",
+    "label": "Money is ready"
+   }
+  },
+  "score": {
+   "total": 70,
+   "level": "hot",
+   "reasons": [
+    {
+     "points": 20,
+     "why": "Asked to visit"
+    },
+    {
+     "points": 15,
+     "why": "Money is ready"
+    },
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    },
+    {
+     "points": 10,
+     "why": "Maple Heights is an area you cover"
+    },
+    {
+     "points": 15,
+     "why": "You have a home that fits"
+    }
+   ],
+   "agent": "Dana"
+  },
+  "reply": "Hello Dr. Brandt,\n\nI've noted this weekend for 77 Orchard Rise in Maple Heights, and I'll call you to confirm the time. It is listed at $815,000 and has five bedrooms. It also features half an acre and a home office. \n\nWhat is the best number to reach you on?\n\nDana\nHollis Street Realty",
+  "english": null,
+  "note": null
+ },
+ {
+  "message": "I'm a realtor with a buyer, what's your commission split on Harbor Point?",
+  "kind": "broker",
+  "facts": {
+   "area": {
+    "value": "Harbor Point",
+    "quote": "Harbor Point",
+    "label": "Harbor Point"
+   }
+  },
+  "score": null,
+  "reply": null,
+  "english": null,
+  "note": "This looks like another agent, not a buyer."
+ },
+ {
+  "message": "Is 31 Tannery Lane move-in ready? I can visit tomorrow, my loan is approved",
+  "kind": null,
+  "facts": {
+   "home": {
+    "value": "HS-104",
+    "quote": "31 Tannery Lane",
+    "label": "Asked about 31 Tannery Lane"
+   },
+   "visit": {
+    "value": true,
+    "quote": "I can visit tomorrow",
+    "label": "Wants to visit, tomorrow",
+    "when": "tomorrow"
+   },
+   "loan": {
+    "value": true,
+    "quote": "my loan is approved",
+    "label": "Money is ready"
+   }
+  },
+  "score": {
+   "total": 60,
+   "level": "hot",
+   "reasons": [
+    {
+     "points": 20,
+     "why": "Asked to visit"
+    },
+    {
+     "points": 15,
+     "why": "Money is ready"
+    },
+    {
+     "points": 25,
+     "why": "Asked about one of your homes by name"
+    }
+   ],
+   "agent": "Marcus"
+  },
+  "reply": "Hi Tanya,\n\nThe listing for 31 Tannery Lane does not state if it is move-in ready. It can close in 30 days and is priced at $398,000.\n\nI will check on the property condition for you. I have noted tomorrow for your visit and will call to confirm the time.\n\nWhat is the best number to reach you on?\n\nMarcus\nHollis Street Realty",
+  "english": null,
+  "note": "Not in the listing: whether 31 Tannery Lane is move-in ready. The reply says you'll check, or you can add the answer now."
+ },
+ {
+  "message": "4 bed with a garage in Riverside, 500k",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 500000,
+    "quote": "500k",
+    "label": "Up to $500,000"
+   },
+   "bhk": {
+    "value": 4,
+    "quote": "4 bed",
+    "label": "4 bed",
+    "most": 4
+   }
+  },
+  "score": {
+   "total": 10,
+   "level": "cold",
+   "reasons": [
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    }
+   ],
+   "agent": "Dana"
+  },
+  "reply": "Hi Kevin,\n\nI don't have any homes in Riverside right now that match everything you asked for. The closest options are 208 Birchwood Court, which is $589,000 and has a two-car garage, though it is over your budget.\n\nAlternatively, 14 Larkspur Way is $425,000 and has a two-car garage, but it only has three bedrooms instead of four. Which of these would you like to see?\n\nDana\nHollis Street Realty",
+  "english": null,
+  "note": null
+ },
+ {
+  "message": "just looking for now, 3 bed around 380k",
+  "kind": null,
+  "facts": {
+   "budget": {
+    "value": 380000,
+    "quote": "380k",
+    "label": "Up to $380,000"
+   },
+   "bhk": {
+    "value": 3,
+    "quote": "3 bed",
+    "label": "3 bed",
+    "most": 3
+   }
+  },
+  "score": {
+   "total": 10,
+   "level": "cold",
+   "reasons": [
+    {
+     "points": 10,
+     "why": "Gave a budget"
+    }
+   ],
+   "agent": "Dana"
+  },
+  "reply": "Hi Nina,\n\nI've looked at what we have for three-bedroom homes. Nothing is quite at your $380,000 mark right now, but I can suggest two options.\n\n31 Tannery Lane is a brick townhouse with a small patio for $398,000. 14 Larkspur Way is a home with a fenced yard for $425,000.\n\nBoth are slightly above your budget. Which of these would you like to see?\n\nDana\nHollis Street Realty",
+  "english": null,
+  "note": null
+ }
+]
